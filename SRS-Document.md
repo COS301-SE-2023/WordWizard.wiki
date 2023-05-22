@@ -420,7 +420,7 @@ The Authentication with Multiple Roles subsystem manages user authentication and
 The User Information Management subsystem handles the management of user profiles and related information. It allows users to create and update their profiles, customize their learning preferences, track their achievements, and manage their account settings.
 
 
-**# Service Contracts:**
+# Service Contracts:
 
 **1) Text-to-speech service:**
 - Service description: This service provides the correct pronunciation of a word.
@@ -464,9 +464,9 @@ The User Information Management subsystem handles the management of user profile
 - Quality requirements: The service should be able to accurately define the words in the vocabulary dictionary and provide clear tips on how to pronounce them in the practice list.
 - Constraints: The service should be able to handle a high volume of requests simultaneously.
 
-**# Architectural requirements **
+# Architectural requirements
 
-**## Quality requirements:**
+## Quality requirements:
 
 **Security:** The system must ensure the confidentiality and integrity of user data, as it will be storing information on young children. The system must have strong authentication and authorization mechanisms to prevent unauthorised access.
 **Privacy:** The system must comply with all regulations as per the Protection of Personal Information (POPI) Act. A privacy policy complying with these regulations must be agreed to by the user before they may use the product. In compliance with these regulations, the user must be able to retrieve any personal data stored by the system, upon request, and they must also be able to delete their account and all the relevant personal data.
@@ -474,76 +474,101 @@ The User Information Management subsystem handles the management of user profile
 **Performance:** The system must perform at an acceptable speed and responsiveness to ensure a positive user experience. The system should be able to handle multiple user sessions and large volumes of data without significant delays.
 **Reliability:** The system must be reliable and available at all times. Any system downtime or service disruptions must be minimised and handled on time.
 **Maintainability:** The system must be easy to maintain and support. Code should be well-documented and modular, with a consistent structure and naming convention. Any necessary updates or modifications should be easily implemented without causing significant downtime or disruptions.
+## Architectural patterns
 
-**## Architectural patterns:**
 In the context of the Word Wizard system, several architectural patterns can be relevant to consider. Here are descriptions of some commonly used architectural patterns and their potential applicability to the Word Wizard system:
 
-1. Layered Architecture: This pattern organizes the system into multiple layers, where each layer has a specific responsibility and interacts with adjacent layers. In the Word Wizard system, a layered architecture can be employed to separate concerns such as the user interface layer, business logic layer, and data access layer. This promotes modularity, reusability, and easier maintenance of the system.
+1. Layered Architecture: 
+   This pattern organizes the system into multiple layers, where each layer has a specific responsibility and interacts with adjacent layers. In the Word Wizard system, a layered architecture can be employed to separate concerns such as the user interface layer, business logic layer, and data access layer. This promotes modularity, reusability, and easier maintenance of the system.
 
-2. Client-Server Architecture: This pattern involves dividing the system into client applications and server applications that communicate over a network. In the Word Wizard system, the client can be the user interface application that interacts with the server-side components responsible for processing and providing word-related functionalities. This pattern enables scalability, allows for centralized control and management, and supports client applications on different platforms.
+2. Client-Server Architecture: 
+   This pattern involves dividing the system into client applications and server applications that communicate over a network. In the Word Wizard system, the client can be the user interface application that interacts with the server-side components responsible for processing and providing word-related functionalities. This pattern enables scalability, allows for centralized control and management, and supports client applications on different platforms.
 
-3. Microservices Architecture: This pattern decomposes the system into small, loosely coupled, and independently deployable services that communicate with each other through APIs. In the Word Wizard system, different functionalities like spell-checking, synonym lookup, and grammar correction can be implemented as separate microservices. This pattern offers flexibility, scalability, and easier maintenance of individual services.
+3. Microservices Architecture: 
+   This pattern decomposes the system into small, loosely coupled, and independently deployable services that communicate with each other through APIs. In the Word Wizard system, different functionalities like spell-checking, synonym lookup, and grammar correction can be implemented as separate microservices. This pattern offers flexibility, scalability, and easier maintenance of individual services.
 
-4. Event-Driven Architecture: This pattern focuses on the production, detection, and consumption of events that trigger actions within the system. In the Word Wizard system, events can be generated when a user enters or modifies text, and these events can be processed by various components to perform tasks like spell-checking or generating suggestions. This pattern enables loose coupling, extensibility, and asynchronous processing.
+4. Event-Driven Architecture: 
+   This pattern focuses on the production, detection, and consumption of events that trigger actions within the system. In the Word Wizard system, events can be generated when a user enters or modifies text, and these events can be processed by various components to perform tasks like spell-checking or generating suggestions. This pattern enables loose coupling, extensibility, and asynchronous processing.
 
-5. Model-View-Controller (MVC): This pattern separates the system into three interconnected components: the model (data and business logic), the view (user interface), and the controller (handles user input and orchestrates interactions between the model and view). In the Word Wizard system, the MVC pattern can be applied to separate the user interface from the underlying logic and data processing, facilitating modularity and easier maintenance.
+5. Model-View-Controller (MVC): 
+   This pattern separates the system into three interconnected components: the model (data and business logic), the view (user interface), and the controller (handles user input and orchestrates interactions between the model and view). In the Word Wizard system, the MVC pattern can be applied to separate the user interface from the underlying logic and data processing, facilitating modularity and easier maintenance.
 
-6. Service-Oriented Architecture (SOA): This pattern focuses on building the system as a collection of services that are loosely coupled, independent, and self-contained. In the Word Wizard system, different functionalities can be encapsulated within services, such as spell-checking service, grammar correction service, or language translation service. This pattern promotes reusability, interoperability, and flexibility.
+6. Service-Oriented Architecture (SOA): 
+   This pattern focuses on building the system as a collection of services that are loosely coupled, independent, and self-contained. In the Word Wizard system, different functionalities can be encapsulated within services, such as spell-checking service, grammar correction service, or language translation service. This pattern promotes reusability, interoperability, and flexibility.
 
 It's important to note that the choice of architectural patterns depends on various factors, including system requirements, scalability needs, development team expertise, and available technologies. It's recommended to carefully evaluate and select the architectural patterns that best align with the specific needs and goals of the Word Wizard system.
 
-**## Design patterns**
-The choice of design patterns depends on various factors, including the programming languages, frameworks, and requirements. We will based on these factors determine the design patterns that we will use. Some ideas for design patterns include a factory pattern to generate the text the user reads, a facade pattern to provide a simple interface and hide the underlying subsystems or a strategy pattern to adjust the difficulty of the reading level.
+## Design patterns
 
-**## Constraints**
+The choice of design patterns depends on various factors, including the programming languages, frameworks, and requirements. We will base the selection of design patterns on these factors. Some ideas for design patterns include a factory pattern to generate the text the user reads, a facade pattern to provide a simple interface and hide the underlying subsystems, or a strategy pattern to adjust the difficulty of the reading level.
+
+## Constraints
+
 Constraints are limitations or restrictions that can impact the design and implementation of a system. Some of the constraints that are relevant to the Word Wizard system include:
 
-1. **Time:** There may be time constraints in terms of delivering the system within a specific timeline. This could impact the design and development of the system, as well as the testing and quality assurance process.
+1. **Time:** 
+   There may be time constraints in terms of delivering the system within a specific timeline. This could impact the design and development of the system, as well as the testing and quality assurance process.
 
-2. **Resources:** Constraints on resources such as hardware, software, and personnel may impact the design and development of the system. The system may need to be designed with scalability in mind so that it can handle an increase in users over time.
+2. **Resources:** 
+   Constraints on resources such as hardware, software, and personnel may impact the design and development of the system. The system may need to be designed with scalability in mind so that it can handle an increase in users over time.
 
-3. **Security:** The system needs to be designed with security in mind, with appropriate measures in place to protect user data and prevent unauthorized access. This may include encryption of data in transit and at rest, as well as access controls and user authentication.
+3. **Security:** 
+   The system needs to be designed with security in mind, with appropriate measures in place to protect user data and prevent unauthorized access. This may include encryption of data in transit and at rest, as well as access controls and user authentication.
 
-4. **Compatibility:** The system needs to be compatible with different platforms, devices, and web browsers. Compatibility constraints may impact the design and development of the system, as well as the testing and quality assurance process.
+4. **Compatibility:** 
+   The system needs to be compatible with different platforms, devices, and web browsers. Compatibility constraints may impact the design and development of the system, as well as the testing and quality assurance process.
 
-5. **Budget:** Budget constraints may impact the resources available for the design, development, and testing of the system. The system may need to be designed with cost-effectiveness in mind, using open-source technologies where possible to reduce licensing costs.
+5. **Budget:** 
+   Budget constraints may impact the resources available for the design, development, and testing of the system. The system may need to be designed with cost-effectiveness in mind, using open-source technologies where possible to reduce licensing costs.
 
-6. **Accessibility:** The system needs to be accessible to users with disabilities, complying with accessibility standards such as the Web Content Accessibility Guidelines (WCAG). This may impact the design and development of the user interface, as well as the testing and quality assurance process.
+6. **Accessibility:** 
+   The system needs to be accessible to users with disabilities, complying with accessibility standards such as the Web Content Accessibility Guidelines (WCAG). This may impact the design and development of the user interface, as well as the testing and quality assurance process.
 
-7. **Regulatory compliance:** The system needs to comply with relevant regulations, such as data protection laws and regulations around accessibility. This may impact the design and development of the system, as well as the testing and quality assurance process.
+7. **Regulatory compliance:** 
+   The system needs to comply with relevant regulations, such as data protection laws and regulations around accessibility. This may impact the design and development of the system, as well as the testing and quality assurance process.
 
-**## Technology requirements**
+## Technology requirements
 
 The technology requirements for the Word Wizard system can be categorized into several areas:
 
-**Front-end Frameworks**
+### Front-end Frameworks
+
 - Angular: A popular TypeScript-based open-source framework for building scalable and efficient web applications.
 - Ionic: A powerful open-source framework for building cross-platform mobile applications using web technologies such as HTML, CSS, and JavaScript.
-**Back-end Frameworks**
+
+### Back-end Frameworks
+
 - Django: A high-level Python web framework for rapid development and clean, pragmatic design.
-**Database**
+
+### Database
+
 - PostgreSQL: A powerful, open-source object-relational database system known for its reliability, scalability, and performance.
 - Firebase: A popular cloud-based NoSQL database and backend service for building web and mobile applications.
-**Cloud Services**
+
+### Cloud Services
+
 - AWS: A comprehensive and flexible cloud computing platform provided by Amazon that offers a wide range of services for computing, storage, and databases.
 - Firebase: A cloud-based mobile and web application development platform that offers a suite of tools and services for building, testing, and deploying applications.
 
-**Testing Frameworks**
+### Testing Frameworks
+
 - Cypress: A popular JavaScript end-to-end testing framework for web applications that runs in the browser.
 - Jest: A JavaScript testing framework used for unit testing and integration testing of React applications.
 - Postman: A collaboration platform for API development that simplifies each step of building an API and streamlines collaboration.
-Version Control
+
+### Version Control
+
 - Git: A free and open-source distributed version control system that helps manage and track changes in source code during software development.
 
-**Alternative Technologies**
+### Alternative Technologies
+
 Alternative technologies that could have been considered for the Word Wizard system:
+
 - React: instead of Angular, we could have used the popular JavaScript framework React for building the front end of the application.
 - Vue.js: another popular JavaScript framework that could have been used instead of Angular or React.
-- Xamarin: instead of using Ionic for building the mobile app, we could have used the cross-platform app development framework Xamarin, which is based on C# and . NET.
+- Xamarin: instead of using Ionic for building the mobile app, we could have used the cross-platform app development framework Xamarin, which is based on C# and .NET.
 - Google Cloud: as an alternative to AWS, we could have used the Google Cloud Platform for hosting our application and managing the backend infrastructure.
 - Ruby on Rails: instead of using Django for the backend, we could have used the popular web framework Ruby on Rails, which is written in Ruby.
 - MySQL: instead of PostgreSQL or Firebase, we could have used the open-source relational database management system MySQL for storing and managing our data.
 - Selenium: instead of Cypress, we could have used Selenium, another popular testing framework for web applications.
 - SoapUI: as an alternative to Postman, we could have used SoapUI, a tool for testing and validating REST and SOAP APIs.
-
-
