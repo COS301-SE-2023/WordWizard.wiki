@@ -1,4 +1,4 @@
-Umleiten (WordWizard)
+# Umleiten (WordWizard)
 Software Requirements Specification
 
 **Introduction**
@@ -8,15 +8,17 @@ Umleiten is proud to present our innovative education system, WordWizard, design
 The business need for our application arises from the Covid19 pandemic, which caused significant disruptions in education, particularly for younger children learning to read. As schools and libraries closed, children lost access to books and the opportunity to learn from teachers and peers. As a result, parents and guardians have been seeking alternative ways to support their children's reading development. Our application addresses this need by providing a user-friendly, engaging, and accessible platform for young children to learn to read from the comfort of their homes.
 
 The scope of our project includes designing and developing a web-based application that utilises machine learning and natural language processing technologies to provide a tailored learning experience for young children. The application will feature a simple and effective user interface, enabling children to easily navigate the program and learn at their own pace. It will also include a system for tracking progress, identifying errors in pronunciation or comprehension, and providing feedback and guidance to improve reading skills. Finally, the application will offer a badge system to incentivize children to continue learning and improving their reading skills.
-User characteristics:
+
+## User characteristics:
 There will be two main users of WordWizard: children learning to read and their parents/guardians.
 
 Young children (ages 5-10) - This is the primary user group of the system. The purpose of the system is to help children learn how to read and improve their reading skills through a series of short passages, each carefully calibrated to their level. The system uses machine learning and natural language processing technologies to provide a tailored and engaging learning experience.
+
 Parents/guardians - The purpose of the system for parents is to provide a tool to support their children's reading development at home. Parents can use the system to monitor their child's progress, view reports and analyses on their child's performance, and provide additional support and guidance as needed.
 
-**## User story:**
+## User story: 
 
-**User stories for children:**
+### User stories for children:
 * As a child user, I want to have a fun and interactive learning experience, so I enjoy practising reading.
 * As a child user, I want the system to provide engaging visuals and animations so that I feel excited and motivated to learn.
 * As a child user, I want the system to provide clear and understandable instructions, so that I can easily follow along and complete exercises
@@ -25,229 +27,287 @@ Parents/guardians - The purpose of the system for parents is to provide a tool t
 * As a child user, I want to be able to practice words that I particularly struggle with, so that I can master them.
 * As a child user, I want to be able to customize my reading experience based on my specific needs.
 
-**User stories for parents:**
+### User stories for parents:
 * As a parent, I want to be able to monitor my child's progress and track their improvement in reading skills, so that I can assess their development.
 * As a parent, I want the system to provide me with reports and insights into my child's strengths and weaknesses in reading so that I can provide targeted support.
 * As a parent, I want the system to allow multiple child profiles so that each of my children can have their own personalized learning experience.
 * As a parent, I want the system to provide regular progress updates and achievements for my child so that I can celebrate their milestones and encourage their reading journey.
 
-**# Functional requirements:**
-**## Use cases**
-**Use Case 01**:
-Badge Rewards for Completed Milestones and Lessons
-Actors: 
-Child User: the person who will be reading the passage
-Description: 
-The child user wants to earn badges for completing milestones and lessons in WordWizard.
-Pre-Conditions: 
-The child user is logged in to the WordWizard system.
-Post-Conditions: 
-The child user receives a badge for completing a milestone or lesson.
-Service Contract:
-The system tracks the child's progress and awards a badge accordingly.
-Normal Flow:
-Child user completes a milestone, such as adding 10 words to their vocabulary dictionary or completing a set of lessons at a particular reading level.
-The system awards a badge.
-The system displays a notification of the milestone that they completed.
-The child user can view earned badges in their progress reports.
-Alternative Flow:
-If the system is unable to award a badge due to technical issues or other errors, the system logs the error and informs the child user with an error message.
-The child user can try completing the milestone or lesson again.
 
-## **Use Case 02: Vocabulary Builder**
-Actors: 
+# Functional requirements:
+
+## Use cases
+
+### Use Case 01: Badge Rewards for Completed Milestones and Lessons
+
+**Actors:** 
+Child User: the person who will be reading the passage
+
+**Description:** 
+The child user wants to earn badges for completing milestones and lessons in WordWizard.
+
+**Pre-Conditions:**
+The child user is logged in to the WordWizard system.
+
+**Post-Conditions:**
+The child user receives a badge for completing a milestone or lesson.
+
+**Service Contract:**
+The system tracks the child's progress and awards a badge accordingly.
+
+**Normal Flow:**
+1. Child user completes a milestone, such as adding 10 words to their vocabulary dictionary or completing a set of lessons at a particular reading level.
+2. The system awards a badge.
+3. The system displays a notification of the milestone that they completed.
+4. The child user can view earned badges in their progress reports.
+
+**Alternative Flow:**
+- If the system is unable to award a badge due to technical issues or other errors, the system logs the error and informs the child user with an error message.
+- The child user can try completing the milestone or lesson again.
+
+### Use Case 02: Vocabulary Builder
+
+**Actors:** 
 Child User
 Vocabulary Service
-Description: 
+
+**Description:** 
 The child user reads a passage in WordWizard and comes across a word that they are unfamiliar with. The child clicks the "help" button next to the word and the system defines the word. The child can then choose to add the word to their personal vocabulary dictionary.
-Preconditions: 
+
+**Preconditions:**
 The child user is logged in to the WordWizard system.
 The child user is reading a passage.
-Post-Conditions: 
-The child user has the definition of the word and the option to add it to their vocabulary dictionary.
-Normal Flow:
-Child user clicks the "help" button next to the word they are unfamiliar with.
-The system retrieves the definition of the word from the Vocabulary Service
-The system displays it to the child user.
-The word is automatically added to the Child user’s vocabulary dictionary.
-Alternative Flow:
-If the Vocabulary Service is unavailable, the system displays a message to the child user indicating that the service is currently unavailable and provides a link to further assistance.
-If the system cannot find the definition of the requested word in the Vocabulary Service, the system displays a message to the child user indicating that the definition is not available and provides a link to further assistance.
 
-## **Use Case 03: Text-to-Speech**
-Actors: 
+**Post-Conditions:**
+The child user has the definition of the word and the option to add it to their vocabulary dictionary.
+
+**Normal Flow:**
+1. Child user clicks the "help" button next to the word they are unfamiliar with.
+2. The system retrieves the definition of the word from the Vocabulary Service.
+3. The system displays it to the child user.
+4. The word is automatically added to the child user's vocabulary dictionary.
+
+**Alternative Flow:**
+- If the Vocabulary Service is unavailable, the system displays a message to the child user indicating that the service is currently unavailable and provides a link to further assistance.
+- If the system cannot find the definition of the requested word in the Vocabulary Service, the system displays a message to the child user indicating that the definition is not available and provides a link to further assistance.
+
+### Use Case 03: Text-to-Speech
+
+**Actors:** 
 Child User
 Text-to-Speech Service
-Description: 
+
+**Description:** 
 The child user is reading a passage in WordWizard and comes across a word that they are uncertain about how to pronounce. The child clicks the "help" button next to the word and the system sends a request to the Text-to-Speech Service to provide the correct pronunciation.
-Preconditions: 
+
+**Preconditions:** 
 The child user is logged in to the WordWizard system.
 The child user is reading a passage.
-Post-Conditions: 
+
+**Post-Conditions:**
 The Text-to-Speech Service provides the correct pronunciation of the word to the child user.
-Normal Flow:
-The child user clicks the "help" button next to the word they are uncertain about.
-The system sends a request to the Text-to-Speech Service to provide the correct pronunciation.
-Text-to-Speech Service provides the correct pronunciation of the word to the child user.
-Alternative Flow:
-If the Text-to-Speech Service is unavailable, the system displays a message to the child user indicating that the service is currently unavailable and provides a link to further assistance.
-If the system cannot find the requested word in the Text-to-Speech Service, the system displays a message to the child user indicating that the word is not available and provides a link to further assistance.
 
+**Normal Flow:**
+1. The child user clicks the "help" button next to the word they are uncertain about.
+2. The system sends a request to the Text-to-Speech Service to provide the correct pronunciation.
+3. Text-to-Speech Service provides the correct pronunciation of the word to the child user.
 
-**## Use Case 04: Reading a passage at the user's reading level**
-Actors:
+**Alternative Flow:**
+- If the Text-to-Speech Service is unavailable, the system displays a message to the child user indicating that the service is currently unavailable and provides a link to further assistance.
+- If the system cannot find the requested word in the Text-to-Speech Service, the system displays a message to the child user indicating that the word is not available and provides a link to further assistance.
+
+### Use Case 04: Reading a passage at the user's reading level
+
+**Actors:**
 User: the person who will be reading the passage.
 Performance Service: To adjust difficulty based on user performance.
 Speech-to-text Service: “Listen” to what the user is reading.
-Description:
-This use case describes the process of selecting and reading a passage at the user's reading level. The user will be able to customise the text size and have the option of highlighting words as they are read. The system will also adjust the difficulty level based on the user's progress and save progress for each user.
-Preconditions:
+
+**Description:**
+This use case describes the process of selecting and reading a passage at the user's reading level. The user will be able to customize the text size and have the option of highlighting words as they are read. The system will also adjust the difficulty level based on the user's progress and save progress for each user.
+
+**Preconditions:**
 The user is logged into the system.
 The user has selected the reading level.
 The user has selected the passage.
-Post-Conditions:
+
+**Post-Conditions:**
 The user has completed reading the passage.
 The user's progress is saved.
-Normal Flow:
-The user selects "Read" from the menu.
-The user selects the reading level.
-The system customises text based on the user's preference.
-The System displays the text for the user to read.
-The user starts reading the passage.
-The Speech-to-Text service listens to the words that are read by the user.
-The system highlights words as they are read.
-The user completes the reading passage.
-The Performance Service adjusts the difficulty level based on the user's progress.
-The system saves the user's progress.
-Alternative Flow:
-If the user encounters an issue while reading, they can choose to:
-Go back to the previous page.
-Adjust the text size or difficulty level.
-Seek assistance from a teacher or tutor.
 
-**## Use Case 05: Tracking user progress through the passage:**
-Actors:
+**Normal Flow:**
+1. The user selects "Read" from the menu.
+2. The user selects the reading level.
+3. The system customizes text based on the user's preference.
+4. The system displays the text for the user to read.
+5. The user starts reading the passage.
+6. The Speech-to-Text service listens to the words that are read by the user.
+7. The system highlights words as they are read.
+8. The user completes the reading passage.
+9. The Performance Service adjusts the difficulty level based on the user's progress.
+10. The system saves the user's progress.
+
+**Alternative Flow:**
+- If the user encounters an issue while reading, they can choose to:
+  - Go back to the previous page.
+  - Adjust the text size or difficulty level.
+  - Seek assistance from a teacher or tutor.
+
+### Use Case 05: Tracking user progress through the passage
+
+**Actors:**
 User: the person who will be reading the passage.
-The Performance Service Track the user through the passage.
-The Speech-to-Text Service: To Track the user through the passage and detect mistakes. 
-Description: 
-The system tracks the user's progress through a reading passage and provides visual feedback on their progress and errors made.
-Preconditions:
-The user has selected a passage to read.
-The system has customised the text size and difficulty level based on the user's preferences.
+Performance Service: Track the user through the passage.
+Speech-to-Text Service: To Track the user through the passage and detect mistakes.
 
-Post-conditions: 
+**Description:** 
+The system tracks the user's progress through a reading passage and provides visual feedback on their progress and errors made.
+
+**Preconditions:**
+The user has selected a passage to read.
+The system has customized the text size and difficulty level based on the user's preferences.
+
+**Post-conditions:**
 The system saves the user's progress, including errors made and time taken to read the passage.
-Normal Flow:
-The system displays a moving cursor or highlighter to show the user's progress through the passage.
-The Speech-to-Text Service is actively detecting pronunciation mistakes.
-If the user makes an error, the system indicates the word where the error was made.
-The system tracks the time taken to read the passage.
-Use Case 06:  Notifying the user of incorrect words:
-Actors:
+
+**Normal Flow:**
+1. The system displays a moving cursor or highlighter to show the user's progress through the passage.
+2. The Speech-to-Text Service is actively detecting pronunciation mistakes.
+3. If the user makes an error, the system indicates the word where the error was made.
+4. The system tracks the time taken to read the passage.
+
+### Use Case 06: Notifying the user of incorrect words:**
+
+**Actors:**
 User: the person who will be reading the passage.
 Vocabulary Service: To add incorrect words to the vocabulary dictionary.
 Speech-to-Text Service: To highlight and detect incorrect words.
 Text-to-Speech Service: To Provide correct feedback on an incorrect word.
-Description: 
-The system notifies the user of incorrectly read words during the reading of a passage, provides feedback on the correct pronunciation or meaning of the word, allows the user to retry reading the word, adds incorrect words to a list for the child to practise more and removes words from the list when the child reads it correctly.
-Preconditions: 
+
+**Description:** 
+The system notifies the user of incorrectly read words during the reading of a passage, provides feedback on the correct pronunciation or meaning of the word, allows the user to retry reading the word, adds incorrect words to a list for the child to practice more, and removes words from the list when the child reads it correctly.
+
+**Preconditions:** 
 The user is reading a passage.
 The system has identified an incorrect word.
-Post-Conditions: 
+
+**Post-Conditions:** 
 The system provides feedback on the correct pronunciation or meaning of the word.
 Allows the user to retry reading the word.
-Updates the list of words in the vocabulary dictionary to practise.
-Normal Flow:
-The Speech-to-Text Service detects an incorrect word during reading.
-The Speech-to-Text Service highlights the incorrect word.
-The system allows the user to retry reading the word.
-The system provides the option for the user to add incorrect words to a dictionary for the child to practise more.
-The system provides feedback on the correct pronunciation or meaning of the word using the Text-to-Speech Service.
+Updates the list of words in the vocabulary dictionary to practice.
 
-**## Use Case 07:  Assisting with learning or pronouncing the words that the user got wrong:**
-Actors:
+**Normal Flow:**
+1. The Speech-to-Text Service detects an incorrect word during reading.
+2. The Speech-to-Text Service highlights the incorrect word.
+3. The system allows the user to retry reading the word.
+4. The system provides the option for the user to add incorrect words to a dictionary for the child to practice more.
+5. The system provides feedback on the correct pronunciation or meaning of the word using the Text-to-Speech Service.
+
+### Use Case 07: Assisting with learning or pronouncing the words that the user got wrong
+
+**Actors:**
 User: the person who will be reading the passage.
 System: The WordWizard system.
 Text-To-Speech Service: To give the correct pronunciation of a word.
 Performance Service: Adjusts the assistance based on the user’s performance.
-Description: 
+
+**Description:** 
 The system assists the user with learning or pronouncing the words that the user got wrong.
-Preconditions: 
+
+**Preconditions:** 
 The user has completed reading the passage.
 The system has identified the incorrect words.
-Post-Conditions:
-The user receives assistance from the system to learn or pronounce the words correctly.
-Normal Flow:
-The system identifies the incorrect words.
-The system provides the Text-To-Speech Service to give the correct pronunciation.
-The system offers tips or advice on how to improve pronunciation or understanding.
-The system uses the Performance Service to keep track of the user's progress and adjusts assistance based on their needs.
 
-**## Use Case 08: Tracking user data and providing insights:**
-Actors:
+**Post-Conditions:**
+The user receives assistance from the system to learn or pronounce the words correctly.
+
+**Normal Flow:**
+1. The system identifies the incorrect words.
+2. The system provides the Text-To-Speech Service to give the correct pronunciation.
+3. The system offers tips or advice on how to improve pronunciation or understanding.
+4. The system uses the Performance Service to keep track of the user's progress and adjusts assistance based on their needs.
+
+### Use Case 08: Tracking user data and providing insights
+
+**Actors:**
 User: the person who will be reading the passage.
 System: The WordWizard system.
 Parent: The Parent of the Child user.
-Performance Service: Collects user data. Generate Insights.
-Description: 
+Performance Service: Collects user data. Generates Insights.
+
+**Description:** 
 The system tracks user data and provides insights into their reading progress and performance.
 
-Preconditions:
+**Preconditions:**
 The user has completed reading a passage.
-Post-Conditions:
-The system has collected and analysed data and provided insights to the user.
-Normal Flow:
-The system collects data on the user's reading progress and performance.
-The system displays insights in an easy-to-understand format, such as graphs or charts.
-The system provides personalised feedback on areas of improvement.
-The system suggests activities or exercises to help the user improve their reading skills.
-The parent user can view advanced insights about the child's progress.
 
-**## Use Case 9: Strong authentication system with multiple roles per account:**
-Actors:
+**Post-Conditions:**
+The system has collected and analyzed data and provided insights to the user.
+
+**Normal Flow:**
+1. The system collects data on the user's reading progress and performance.
+2. The system displays insights in an easy-to-understand format, such as graphs or charts.
+3. The system provides personalized feedback on areas of improvement.
+4. The system suggests activities or exercises to help the user improve their reading skills.
+5. The parent user can view advanced insights about the child's progress.
+
+### Use Case 09: Strong authentication system with multiple roles per account
+
+**Actors:**
 User: the person who will be reading the passage.
 Parent: The Parent of the Child user.
-Authorization Service: To verify log in credentials.
-Description:
+Authorization Service: To verify log-in credentials.
+
+**Description:**
 The use case involves providing a strong authentication system that allows users to sign up for an account and securely store their information. The system should also offer a secure login system to ensure the user's data is protected. Additionally, multiple roles per account should be implemented to allow parents to monitor and control app usage. The system should also ensure compliance with data privacy regulations and policies to protect user privacy.
-Preconditions:
+
+**Preconditions:**
 Users must have access to the app and the internet.
-Post-Conditions:
-The user's information is securely stored. 
+
+**Post-Conditions:**
+The user's information is securely stored.
 The user can access the app with the appropriate role.
-Normal Flow:
-Parent User creates accounts with personal information.
-Users provide login credentials for the created account.
-The system verifies the login credentials using the Authorization Service and logs the user in with the appropriate role.
-Parent Users can monitor and control app usage for their children.
-Alternative Flow:
-Users can also sign up using an existing account such as Google or Facebook.
-Users can reset their password if they forget their login credentials.
 
-**## Use Case 10: User information management:**
-Actors:
+**Normal Flow:**
+1. Parent User creates accounts with personal information.
+2. Users provide login credentials for the created account.
+3. The system verifies the login credentials using the Authorization Service and logs the user in with the appropriate role.
+4. Parent Users can monitor and control app usage for their children.
+
+**Alternative Flow:**
+- Users can also choose to reset their password or recover their account if they forget their login credentials.
+- If there is an issue with the login process or authentication service, the system should display an error message and provide assistance to resolve the issue.
+
+### Use Case 10: Reporting and handling inappropriate content
+
+**Actors:**
 User: the person who will be reading the passage.
-Parent: The Parent of the Child user.
-Description:
-Managing personal information of parent and child users.
-Preconditions: 
-The user is logged in and authorised to manage personal information.
-Post-Conditions:
-Personal information is updated and stored securely.
-Normal Flow:
-The parent user logs in to the system.
-The parent user navigates to the user information management section.
-Parent user selects the information they want to update.
-The parent user makes the necessary changes.
-The parent user saves the changes.
+System: The WordWizard system.
+Moderation Service: To detect and handle inappropriate content.
+Support Team: To handle reported content.
 
-Alternative Flow:
-The parent user logs in to the system.
-The parent user navigates to the user information management section.
-Parent user selects the information they want to view.
-The system displays the information to the parent user.
-The parent user logs out of the system.
+**Description:**
+This use case describes the process of reporting and handling inappropriate content within the WordWizard system. Users can report any content they deem inappropriate, and the system will take appropriate actions to address the issue.
+
+**Preconditions:**
+The user has encountered inappropriate content within the WordWizard system.
+
+**Post-Conditions:**
+The inappropriate content is reported and handled accordingly.
+
+**Normal Flow:**
+1. The user encounters inappropriate content within the WordWizard system.
+2. The user reports the content by using the provided reporting feature.
+3. The Moderation Service detects and reviews the reported content.
+4. If the content is confirmed as inappropriate, the Moderation Service takes appropriate actions, such as removing the content or issuing a warning.
+5. The Support Team is notified of the reported content and takes further actions if necessary.
+6. The user receives a notification or acknowledgement of their report.
+
+**Alternative Flow:**
+- If the Moderation Service is unavailable or encounters an error, the system should log the issue and inform the Support Team to handle the reported content manually.
+- If the reported content is not confirmed as inappropriate, the system should provide feedback to the user and explain the decision.
+- The system should ensure user privacy and not disclose the identity of the reporter to other users.
+
 
 **# Requirements**
 **## Reading a passage at the user's reading level:**
@@ -329,7 +389,7 @@ The Tracking User Data and Insights subsystem collects and analyzes user data to
 The Authentication with Multiple Roles subsystem manages user authentication and access control within the WordWizard system. It supports multiple user roles, such as students, teachers, or administrators, and ensures secure and authorized access to different system functionalities based on each role's permissions.
 
 **Subsystem 10:** User information management.
-The User Information Management subsystem handles the management of user profiles and related information. It allows users to create and update their profiles, customize their learning preferences, track their achievements, and manage their account settings.
+The User Information Management subsystem handles the management of user-profiles and related information. It allows users to create and update their profiles, customize their learning preferences, track their achievements, and manage their account settings.
 
 **# Service Contracts:**
 
