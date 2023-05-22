@@ -308,88 +308,117 @@ The inappropriate content is reported and handled accordingly.
 - If the reported content is not confirmed as inappropriate, the system should provide feedback to the user and explain the decision.
 - The system should ensure user privacy and not disclose the identity of the reporter to other users.
 
+# Requirements
 
-**# Requirements**
-**## Reading a passage at the user's reading level:**
-The system shall allow the user to select a passage to read from a list of passages.
-The system shall allow the user to customise the text size.
-The system shall display the selected passage on the screen.
-The system shall adjust the difficulty level of the passages based on the user's progress.
-The system shall save progress for each user
+## Reading a passage at the user's reading level
 
-**## Tracking user progress through the passage:**
-The system shall display a moving cursor or highlighter to show the user's progress.
-The system shall indicate where the user made errors by highlighting the words or sentences.
-The system shall track the time taken to read the passage.
+### Functional Requirements:
+1. The system shall allow the user to select a passage to read from a list of passages.
+2. The system shall allow the user to customize the text size.
+3. The system shall display the selected passage on the screen.
+4. The system shall adjust the difficulty level of the passages based on the user's progress.
+5. The system shall save progress for each user.
 
-**## Notifying the user of incorrect words:**
-The system shall indicate the incorrect word with an error message or notification.
-The system shall provide feedback on the correct pronunciation or meaning of the word.
-The system shall allow the user to retry reading the word.
+## Tracking user progress through the passage
 
-**## Assisting with learning or pronouncing the words that the user got wrong:**
-The system shall provide Text-To-Speech technology to help with pronunciation.
-The system shall offer tips or advice on how to improve pronunciation or understanding.
-The system shall keep track of the user's progress and adjust assistance based on their needs.
+### Functional Requirements:
+1. The system shall display a moving cursor or highlighter to show the user's progress.
+2. The system shall indicate where the user made errors by highlighting the words or sentences.
+3. The system shall track the time taken to read the passage.
 
-**## Tracking user progress and providing insights:**
-The system shall collect data on the user's reading progress and performance.
-The system shall display insights in an easy-to-understand format, such as graphs or charts.
-The system shall provide personalised feedback on areas of improvement.
-The system shall suggest activities or exercises to help the user improve their reading skills.
+## Notifying the user of incorrect words
 
-**## Implementing a badge system to reward progression:**
-The system shall provide badges or rewards to motivate the user.
-The system shall provide feedback on how the user can earn new badges or rewards.
-The system shall celebrate the user's progress through visual or auditory feedback.
+### Functional Requirements:
+1. The system shall indicate the incorrect word with an error message or notification.
+2. The system shall provide feedback on the correct pronunciation or meaning of the word.
+3. The system shall allow the user to retry reading the word.
 
-**## Strong authentication system with multiple roles per account:**
-The system shall allow users to sign up for an account and securely store their information.
-The system shall offer a secure login system to ensure the user's data is protected.
-The system shall implement multiple roles per account to allow parents to monitor and control the app usage.
-The system shall ensure compliance with data privacy regulations and policies to protect user privacy.
+## Assisting with learning or pronouncing the words that the user got wrong
 
-**## Vocabulary Dictionary for users to review words:**
-The system shall add new words that the user learns to their vocabulary dictionary.
-The system shall allow the user to search for words in the dictionary.
-The system shall allow the user to see the definition of words in the dictionary.
+### Functional Requirements:
+1. The system shall provide Text-To-Speech technology to help with pronunciation.
+2. The system shall offer tips or advice on how to improve pronunciation or understanding.
+3. The system shall keep track of the user's progress and adjust assistance based on their needs.
 
-**## Practise List for users to practise words:**
-The system shall add words that the user struggles with to the practice list.
-The system shall allow the user to practise the words and help them with the pronunciation of the words.
-The system shall remove the word once the user has mastered it.
+## Tracking user progress and providing insights
 
-**# Subsystems**
+### Functional Requirements:
+1. The system shall collect data on the user's reading progress and performance.
+2. The system shall display insights in an easy-to-understand format, such as graphs or charts.
+3. The system shall provide personalized feedback on areas of improvement.
+4. The system shall suggest activities or exercises to help the user improve their reading skills.
 
-**Subsystem 1:** Badge Rewards and Milestones.
+## Implementing a badge system to reward progression
+
+### Functional Requirements:
+1. The system shall provide badges or rewards to motivate the user.
+2. The system shall provide feedback on how the user can earn new badges or rewards.
+3. The system shall celebrate the user's progress through visual or auditory feedback.
+
+## Strong authentication system with multiple roles per account
+
+### Functional Requirements:
+1. The system shall allow users to sign up for an account and securely store their information.
+2. The system shall offer a secure login system to ensure the user's data is protected.
+3. The system shall implement multiple roles per account to allow parents to monitor and control the app usage.
+4. The system shall ensure compliance with data privacy regulations and policies to protect user privacy.
+
+## Vocabulary Dictionary for users to review words
+
+### Functional Requirements:
+1. The system shall add new words that the user learns to their vocabulary dictionary.
+2. The system shall allow the user to search for words in the dictionary.
+3. The system shall allow the user to see the definition of words in the dictionary.
+
+## Practice List for users to practice words
+
+### Functional Requirements:
+1. The system shall add words that the user struggles with to the practice list.
+2. The system shall allow the user to practice the words and help them with the pronunciation of the words.
+3. The system shall remove the word once the user has mastered it.
+
+# Subsystems
+
+## Subsystem 1: Badge Rewards and Milestones
+
 This subsystem handles the implementation of a badge and milestone system to reward users for their achievements and progress in mastering words.
 
-**Subsystem 2:** Vocabulary Builder.
+## Subsystem 2: Vocabulary Builder
+
 The Vocabulary Builder subsystem focuses on helping users expand their vocabulary. It provides a collection of words, allowing users to learn new words and their definitions.
 
-**Subsystem 3:** Word assistance using Text-to-Speech.
-This subsystem integrates a Text-to-Speech functionality to assist users in proper word pronunciation.
+## Subsystem 3: Word assistance using Text-to-Speech
 
-**Subsystem 4:** Level Matched Reading.
+This subsystem integrates Text-to-Speech functionality to assist users in proper word pronunciation.
+
+## Subsystem 4: Level Matched Reading
+
 The Level Matched Reading subsystem ensures that users are presented with reading materials appropriate for their skill level. It analyzes user performance, assesses their word mastery level, and delivers reading passages or articles that align with their proficiency.
 
-**Subsystem 5:** Progress Tracking.
+## Subsystem 5: Progress Tracking
+
 The Progress Tracking subsystem monitors and records users' progress throughout the WordWizard system. It keeps track of completed levels, achievements, learning milestones, and other relevant metrics.
 
-**Subsystem 6:** Incorrect word Notifications.
+## Subsystem 6: Incorrect word Notifications
+
 This subsystem detects and notifies users when they pronounce or use a word incorrectly. It analyzes user input, compares it against correct pronunciation or word usage, and provides real-time feedback to help users improve their language skills and reduce errors.
 
-**Subsystem 7:**  Learning and pronouncing assistance.
+## Subsystem 7: Learning and Pronouncing Assistance
+
 The Learning and Pronouncing Assistance subsystem provides additional learning support to users. It may include tips, guidance, or audiovisual materials to assist in understanding word meanings, pronunciations, and usage.
 
-**Subsystem 8:** Tracking user data and insights.
-The Tracking User Data and Insights subsystem collects and analyzes user data to generate insights and patterns. It gathers information on user interactions, performance, preferences, and progress. 
+## Subsystem 8: Tracking user data and insights
 
-**Subsystem 9:** Authentication with multiple roles.
+The Tracking User Data and Insights subsystem collects and analyzes user data to generate insights and patterns. It gathers information on user interactions, performance, preferences, and progress.
+
+## Subsystem 9: Authentication with multiple roles
+
 The Authentication with Multiple Roles subsystem manages user authentication and access control within the WordWizard system. It supports multiple user roles, such as students, teachers, or administrators, and ensures secure and authorized access to different system functionalities based on each role's permissions.
 
-**Subsystem 10:** User information management.
-The User Information Management subsystem handles the management of user-profiles and related information. It allows users to create and update their profiles, customize their learning preferences, track their achievements, and manage their account settings.
+## Subsystem 10: User information management
+
+The User Information Management subsystem handles the management of user profiles and related information. It allows users to create and update their profiles, customize their learning preferences, track their achievements, and manage their account settings.
+
 
 **# Service Contracts:**
 
