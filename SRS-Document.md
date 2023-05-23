@@ -474,29 +474,18 @@ The User Information Management subsystem handles the management of user profile
 **Performance:** The system must perform at an acceptable speed and responsiveness to ensure a positive user experience. The system should be able to handle multiple user sessions and large volumes of data without significant delays.
 **Reliability:** The system must be reliable and available at all times. Any system downtime or service disruptions must be minimised and handled on time.
 **Maintainability:** The system must be easy to maintain and support. Code should be well-documented and modular, with a consistent structure and naming convention. Any necessary updates or modifications should be easily implemented without causing significant downtime or disruptions.
+
 ## Architectural patterns
 
-In the context of the Word Wizard system, several architectural patterns can be relevant to consider. Here are descriptions of some commonly used architectural patterns and their potential applicability to the Word Wizard system:
+Considering the specific requirements of the Word Wizard system, two architectural patterns emerge as the most suitable options:
 
-1. Layered Architecture: 
-   This pattern organizes the system into multiple layers, where each layer has a specific responsibility and interacts with adjacent layers. In the Word Wizard system, a layered architecture can be employed to separate concerns such as the user interface layer, business logic layer, and data access layer. This promotes modularity, reusability, and easier maintenance of the system.
+1. Layered Architecture: The Layered Architecture pattern provides an effective approach for organizing the Word Wizard system. By dividing the system into distinct layers, such as the user interface, business logic, and data access layers, it promotes modularization and simplifies maintenance. This pattern enables reusability and scalability by isolating different components, ensuring that changes made in one layer have minimal impact on others.
 
-2. Client-Server Architecture: 
-   This pattern involves dividing the system into client applications and server applications that communicate over a network. In the Word Wizard system, the client can be the user interface application that interacts with the server-side components responsible for processing and providing word-related functionalities. This pattern enables scalability, allows for centralized control and management, and supports client applications on different platforms.
+2. Microservices Architecture: The Microservices Architecture pattern is well-aligned with the goals of the Word Wizard system. By breaking down the system into small, independent services that communicate through APIs, it offers flexibility, scalability, and streamlined maintenance of specific functionalities. Each microservice can be dedicated to a particular task, such as spell-checking, synonym lookup, or grammar correction. This pattern enables seamless updates and enhancements without disrupting the entire system.
 
-3. Microservices Architecture: 
-   This pattern decomposes the system into small, loosely coupled, and independently deployable services that communicate with each other through APIs. In the Word Wizard system, different functionalities like spell-checking, synonym lookup, and grammar correction can be implemented as separate microservices. This pattern offers flexibility, scalability, and easier maintenance of individual services.
+These two architectural patterns, Layered Architecture and Microservices Architecture have been carefully chosen for the Word Wizard system based on their ability to address the system's requirements. By employing a Layered Architecture, the system can achieve modularity and ease of maintenance, while the Microservices Architecture facilitates flexibility and scalability for individual functionalities.
 
-4. Event-Driven Architecture: 
-   This pattern focuses on the production, detection, and consumption of events that trigger actions within the system. In the Word Wizard system, events can be generated when a user enters or modifies text, and these events can be processed by various components to perform tasks like spell-checking or generating suggestions. This pattern enables loose coupling, extensibility, and asynchronous processing.
-
-5. Model-View-Controller (MVC): 
-   This pattern separates the system into three interconnected components: the model (data and business logic), the view (user interface), and the controller (handles user input and orchestrates interactions between the model and view). In the Word Wizard system, the MVC pattern can be applied to separate the user interface from the underlying logic and data processing, facilitating modularity and easier maintenance.
-
-6. Service-Oriented Architecture (SOA): 
-   This pattern focuses on building the system as a collection of services that are loosely coupled, independent, and self-contained. In the Word Wizard system, different functionalities can be encapsulated within services, such as spell-checking service, grammar correction service, or language translation service. This pattern promotes reusability, interoperability, and flexibility.
-
-It's important to note that the choice of architectural patterns depends on various factors, including system requirements, scalability needs, development team expertise, and available technologies. It's recommended to carefully evaluate and select the architectural patterns that best align with the specific needs and goals of the Word Wizard system.
+The selection of these architectural patterns for the Word Wizard system reflects a thoughtful consideration of the system's unique needs and goals, ensuring an optimal foundation for its successful implementation.
 
 ## Design patterns
 
