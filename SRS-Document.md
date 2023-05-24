@@ -477,15 +477,15 @@ The User Information Management subsystem handles the management of user profile
 
 ## Architectural patterns
 
-Considering the specific requirements of the Word Wizard system, two architectural patterns emerge as the most suitable options:
+Considering the specific requirements of the Word Wizard system, we have chosen two architectural patterns that best align with our goals:
 
-1. Layered Architecture: The Layered Architecture pattern provides an effective approach for organizing the Word Wizard system. By dividing the system into distinct layers, such as the user interface, business logic, and data access layers, it promotes modularization and simplifies maintenance. This pattern enables reusability and scalability by isolating different components, ensuring that changes made in one layer have minimal impact on others.
+* MVC (Model-View-Controller) for Front-End: With Angular as our front-end framework, we leverage the inherent MVC architecture it provides. This pattern separates the system into three interconnected components: the model (data and business logic), the view (user interface), and the controller (handles user input and orchestrates interactions between the model and view). By adopting this pattern, we ensure a clear separation of concerns, facilitating modularity and easier maintenance of the front-end codebase.
 
-2. Microservices Architecture: The Microservices Architecture pattern is well-aligned with the goals of the Word Wizard system. By breaking down the system into small, independent services that communicate through APIs, it offers flexibility, scalability, and streamlined maintenance of specific functionalities. Each microservice can be dedicated to a particular task, such as spell-checking, synonym lookup, or grammar correction. This pattern enables seamless updates and enhancements without disrupting the entire system.
+* Layered Architecture for Back-End: To ensure a well-organized and maintainable back-end system, we employ the Layered Architecture pattern. This approach involves dividing the system into different layers, such as the user interface layer, business logic layer, and data access layer. Each layer has a specific responsibility and interacts with adjacent layers. By implementing this pattern, we promote modularity, reusability, and easier maintenance of the back-end components. Changes made in one layer have minimal impact on others, enhancing flexibility and scalability.
 
-These two architectural patterns, Layered Architecture and Microservices Architecture have been carefully chosen for the Word Wizard system based on their ability to address the system's requirements. By employing a Layered Architecture, the system can achieve modularity and ease of maintenance, while the Microservices Architecture facilitates flexibility and scalability for individual functionalities.
+The combination of MVC for the front end and Layered Architecture for the back end provides a solid foundation for the Word Wizard system. It allows us to effectively manage complexity, separate concerns, and ensure the scalability and maintainability of our application. These architectural patterns have been thoughtfully selected to meet our specific requirements and lay the groundwork for a robust and flexible language-learning platform.
 
-The selection of these architectural patterns for the Word Wizard system reflects a thoughtful consideration of the system's unique needs and goals, ensuring an optimal foundation for its successful implementation.
+By adopting these architectural patterns, we are confident that Word Wizard will deliver a seamless and enriching experience to our users, enabling them to enhance their language skills with ease and confidence.
 
 ## Design patterns
 
